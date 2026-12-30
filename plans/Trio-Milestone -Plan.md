@@ -1,4 +1,4 @@
-# Milestone Plan: <Team name>
+# Milestone Plan: <Trio>
 
 <!--
 How to use this template
@@ -13,14 +13,14 @@ Be specific: every deliverable needs a way to check it.
 
 | | |
 |---|---|
-| **Team name** | |
-| **Track** | <!-- Safe & Controlled AI / Private & Verifiable AI / Research & Code Assistants / Campus & Industrial Operations / Open Innovation --> |
-| **Team lead** | <!-- name and GitHub handle --> |
+| **Team name** |Trio |
+| **Track** | <!-- / Campus & Industrial Operations /  --> |
+| **Team lead** | <!-- Jiya Thakur & JiyaThakur28--> |
 | **Team repository** | <!-- link --> |
-| **Ideathon presentation** | <!-- link to the slides your team presented at the ideathon. Anyone with the link must be able to view them. --> |
+| **Ideathon presentation** | <https://1drv.ms/p/c/a834c5e9d5a35344/IQDRtjG0T04_R7XpXlDcYXpbAWdUDI9IVMC3XNzww5kJt-4?e=rSdDy9--> |
 
 | Member | GitHub handle |
-|---|---|
+||---|
 | | |
 | | |
 
