@@ -14,8 +14,8 @@ Be specific: every deliverable needs a way to check it.
 | | |
 |---|---|
 | **Team name** |Trio |
-| **Track** | <!-- / Campus & Industrial Operations /  --> |
-| **Team lead** | <!-- Jiya Thakur & JiyaThakur28--> |
+| **Track** |  Campus & Industrial Operations  |
+| **Team lead** | Jiya Thakur & JiyaThakur28 |
 | **Team repository** | <!-- link --> |
 | **Ideathon presentation** | <https://1drv.ms/p/c/a834c5e9d5a35344/IQDRtjG0T04_R7XpXlDcYXpbAWdUDI9IVMC3XNzww5kJt-4?e=rSdDy9--> |
 
@@ -29,28 +29,31 @@ Be specific: every deliverable needs a way to check it.
 <!-- 3 short parts. -->
 
 **The problem:**
-
+Selecting a suitable construction site for a proposed project requires analysing project documents, site conditions, suitability and potential risks. This process can be time-consuming and difficult without proper guidance.
 **Who the users are:**
+Construction planners, civil engineers, project developers, architects and people involved in construction project planning.
 
 **Why it matters:**
-
+Choosing an unsuitable construction site can lead to safety concerns, financial losses, project delays and environmental problems. CIVIORA AI aims to make preliminary site evaluation easier through AI-assisted document analysis and risk assessment.
 ## Project details
 
 **Tech stack:**
+To be finalised based on the selected AI models, document-processing tools, backend, frontend and database.
+**Architecture:**
 
-**Architecture:** <!-- How the parts fit together. A diagram or sketch is welcome. -->
+The user uploads a project document. The AI agent extracts and analyses the information and generates a preliminary report. It then evaluates the proposed construction site using available site information and relevant data. If the site appears unsuitable, it suggests alternative locations and identifies potential risks. Finally, it generates a comprehensive assessment report.
+**Data and tools:**
+Project documents uploaded by users, proposed site information, relevant geographical and environmental information, and AI-based document analysis tools. Personal data handling will be minimised.
 
-**Data and tools:** <!-- What data the agent uses, and what tools it can call. Say whether any personal data is involved. -->
-
+**Mockups (optional):**
+To be developed.
 **Mockups (optional):**
 
 ## Out of scope
 
-<!-- What the project will NOT do. This keeps expectations realistic. -->
-
--
--
-
+- CIVIORA AI will not replace professional civil engineers, architects or certified site inspectors.
+- It will not provide legally binding construction approvals.
+- It will not guarantee that a construction site is completely risk-free
 ## Standard deliverables
 
 <!--
@@ -63,12 +66,11 @@ each delivery links to what changed that month.
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 0a | Licence | MIT or Apache 2.0, added in month 2 | Licence file present (checked once, in month 2) |
-| 0b | Documentation | *Example: a README with setup steps and how to run the agent, kept up to date as features are added* | *Example: mentor follows the README on a fresh machine and the agent runs* |
-| 0c | Testing guide | *Example: tests for the core functions, with instructions for running them; new features get new tests* | *Example: mentor runs the tests and they pass* |
-| 0d | Short write-up | *Example: a short post each month on what was built, usable for the ArQ and ISTE showcase* | *Example: post linked in the delivery report* |
-| 0e | Decision notes | *Example: a note for each significant design choice made that month: what was chosen, what was rejected, why, and the tradeoff* | *Example: notes present in the repository* |
-
+| 0a | Licence | Add an appropriate open-source licence to the project in Month 2. | Mentor checks that the licence file exists. |
+| 0b | Documentation | Maintain a README containing project information, setup instructions and features. | Mentor follows the README instructions. |
+| 0c | Testing guide | Maintain test cases for document analysis, site evaluation and risk assessment. | Mentor follows the testing instructions. |
+| 0d | Short write-up | Publish a short monthly update explaining completed work and improvements. | Mentor checks the monthly update. |
+| 0e | Decision notes | Record important technical decisions and reasons behind them. | Mentor reviews the decision notes. |
 ## Deliverables by month
 
 <!--
@@ -90,28 +92,34 @@ Delete the two italic example rows once you have added your own.
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 1 | *Example (research assistant): Paper summary* | *Given a link to a research paper, the agent returns a summary of its key claims, each pointing to the section it came from* | *Run it on 3 papers; every claim matches the section it cites* |
-| 2 | *Example (code review assistant): Pull request review* | *The agent reviews a pull request and comments on bugs it finds, with a suggested fix for each* | *Run it on a pull request with 3 planted bugs; it flags at least 2 with a sensible fix* |
+|1 | Document upload | Create a basic interface where users can upload project-related documents. | Upload a sample PDF and confirm that it is accepted. |
+| 2 | AI document analysis | Develop an AI agent that extracts and analyses information from uploaded documents. | Upload a sample document and check whether the extracted information is accurate. |
+| 3 | Preliminary report | Generate a preliminary project analysis report from the uploaded document. | Mentor uploads a sample document and checks the generated report. |
 
 ### Month 3: Safe and private
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 1 | | | |
+| 1 | Site information input | Allow users to provide the proposed construction site's location and relevant details. | Enter sample site information and verify that it is stored or processed correctly. |
+| 2 | Site suitability analysis | Develop an AI-assisted system to evaluate the suitability of the proposed site using available information. | Test with sample site information and review the assessment. |
+| 3 | Privacy and safety | Implement appropriate data protection, access controls and limitations on AI-generated assessments. | Mentor reviews the privacy and safety measures. |
 
 ### Month 4: Real-world testing
 
-<!-- Real users or real data, as your project allows. Before any real-user pilot, go through the Gate 2 safety check with your mentor. -->
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 1 | | | |
+| 1 | Risk assessment | Identify potential construction, environmental and location-related risks using available data. | Test sample cases and check whether relevant risks are identified. |
+| 2 | Alternative site suggestions | Suggest potentially suitable alternative locations when the proposed site has suitability concerns. | Provide a sample unsuitable-site case and review the suggestions. |
+| 3 | Testing report | Document the results, limitations and errors found during testing. | Mentor reviews the testing report. |
 
 ### Month 5: Improve and deploy
 
 | # | Deliverable | Specification | How to verify |
 |---|---|---|---|
-| 1 | | | |
+| 1 | Integrated AI agent | Integrate document analysis, site evaluation, risk assessment and alternative suggestions. | Test the complete workflow using a sample project. |
+| 2 | Final report generation | Generate a comprehensive report containing all analysis results. | Mentor uploads a sample document and checks the final report. |
+| 3 | System improvements | Improve the interface, accuracy, reliability and performance based on testing feedback. | Compare testing results before and after improvements. |
 
 ### Month 6: Final package and pitch (Gate 3)
 
