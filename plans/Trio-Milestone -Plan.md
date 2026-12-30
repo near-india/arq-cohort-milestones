@@ -20,9 +20,9 @@ Be specific: every deliverable needs a way to check it.
 | **Ideathon presentation** | <https://1drv.ms/p/c/a834c5e9d5a35344/IQDRtjG0T04_R7XpXlDcYXpbAWdUDI9IVMC3XNzww5kJt-4?e=rSdDy9--> |
 
 | Member | GitHub handle |
-||---|
-| | |
-| | |
+|Jiya Thakur |JiyaThakur28|
+|Gauri Vakkar | |
+|Aishwarya Ganji | |
 
 ## Overview
 
